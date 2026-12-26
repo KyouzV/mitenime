@@ -1,5 +1,3 @@
-<script src="src/js/animreview.js"></script>
-
 <script>
     $(document).ready(function(){
     document.getElementById("animreviewkelompok3").scrollIntoView({behavior: "smooth"});
